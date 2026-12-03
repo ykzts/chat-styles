@@ -183,10 +183,10 @@
     "@swc/core" "~1.16.0"
     next-intl-swc-plugin-extractor "4.15.1"
 
-"@eloqnt/format-json@~0.1.1":
-  version "0.1.1"
-  resolved "https://registry.yarnpkg.com/@eloqnt/format-json/-/format-json-0.1.1.tgz#84eb86ebbd1eba41680f6431e660cab2fa367611"
-  integrity sha512-Pp8DZPMSWBZy8CydZ293LhXnopdiIVdKO0z//fWFA+Cq1CK9vk2DdoigEFxjWl4CqYfXrRQYPdaKEKTC/9e1CQ==
+"@eloqnt/format-json@~0.1.1", "@eloqnt/format-json@~0.1.2":
+  version "0.1.2"
+  resolved "https://registry.yarnpkg.com/@eloqnt/format-json/-/format-json-0.1.2.tgz#e4151d24c5587d2c37a398d6f9810ce726800fc1"
+  integrity sha512-hfXb0gYhS/JR5Byvw+Aqq+kGy1J2Kwje3BGfeqkl1CDHzsBPRrgOOmdz3gVVz+rWpuIySrzu53CJ38z+BK0J6w==
   dependencies:
     "@eloqnt/config" "^0.1.2"
 
@@ -304,10 +304,15 @@
     "@eslint/core" "^1.2.1"
     levn "^0.4.1"
 
-"@formatjs/fast-memoize@3.1.7", "@formatjs/fast-memoize@^3.1.0":
+"@formatjs/fast-memoize@3.1.7":
   version "3.1.7"
   resolved "https://registry.yarnpkg.com/@formatjs/fast-memoize/-/fast-memoize-3.1.7.tgz#5f79b3756e4bcb5faee47b3a2f01216e1212c9e4"
   integrity sha512-zXfhLpvA6T7+efdt9JLbBwZ00tT7NsBMDVnDu8rpHeNNv8KfRZAMo2gkG0k9lK/Nzc//3kJ9pImsfuJxk3KhUA==
+
+"@formatjs/fast-memoize@3.1.8", "@formatjs/fast-memoize@^3.1.0":
+  version "3.1.8"
+  resolved "https://registry.yarnpkg.com/@formatjs/fast-memoize/-/fast-memoize-3.1.8.tgz#1442251fe4107ba127904c22a815fae33a961c98"
+  integrity sha512-Y9YFFfeBDkAWmLWD3LVNHbHlyELsP2lYRNoY6+QhtPh1/ujCiX5QYBzAqe0cWdkCxKVezHLt0qjWz1veEUV7UA==
 
 "@formatjs/icu-messageformat-parser@3.5.23", "@formatjs/icu-messageformat-parser@^3.4.0":
   version "3.5.23"
@@ -321,12 +326,12 @@
   resolved "https://registry.yarnpkg.com/@formatjs/icu-skeleton-parser/-/icu-skeleton-parser-2.1.13.tgz#b51ec5c826b93c34d4e45390a4d32d05c222cf07"
   integrity sha512-IdAJ9NrHn7AF0zqncD9UpxQozTYyJtbwwrZnJMEKVxTcOOXtVkUb2XYTpNOGTAv58NCsk0rjRB9G+i2SvBmGAQ==
 
-"@formatjs/intl-localematcher@^0.8.1":
-  version "0.8.14"
-  resolved "https://registry.yarnpkg.com/@formatjs/intl-localematcher/-/intl-localematcher-0.8.14.tgz#edae3d2f0a651b6a2c2abc1080fbcf676e7ffc2f"
-  integrity sha512-8O7V38QmbB11+ryJ3KM/znrzXtiqgpXzqNoqDsndHZZ5/zDKTTL+cf5F0mzXkQEwhx8IlWnqYvEovf2S5EwLTw==
+"@formatjs/intl-localematcher@^0.10.1":
+  version "0.10.3"
+  resolved "https://registry.yarnpkg.com/@formatjs/intl-localematcher/-/intl-localematcher-0.10.3.tgz#779c81adb4f6b48e18adafb10a970ffa80cb0c12"
+  integrity sha512-qHGNMjYbewa1uteT7VFPot2+q9glcBMVRQhmQNXgNYia35Arzln7vJ4Zyj6ktm6POzRc3SW/CTAhhSnMQSFvJg==
   dependencies:
-    "@formatjs/fast-memoize" "3.1.7"
+    "@formatjs/fast-memoize" "3.1.8"
 
 "@humanfs/core@^0.19.2":
   version "0.19.2"
@@ -3955,17 +3960,17 @@ next-intl-swc-plugin-extractor@4.15.1:
   resolved "https://registry.yarnpkg.com/next-intl-swc-plugin-extractor/-/next-intl-swc-plugin-extractor-4.15.1.tgz#27d0bf64b687296675cf344431b4e838c41d26b1"
   integrity sha512-n+CrfyQ3obIpZoaHtlHvtTLg6EuFcmSC3c71Yv0Kh4/5zenBJ8WeYP/xAnsiwQjZcaK9zie0SHwWeIG+5OJaBw==
 
-next-intl@^4.16.2:
-  version "4.16.2"
-  resolved "https://registry.yarnpkg.com/next-intl/-/next-intl-4.16.2.tgz#a8be3c0777e50dc3d7590723078485e1352b3b82"
-  integrity sha512-UEvQdkU9TV/hIbJy9DPnZ66g7nhyQhRtO3om99KuB66e0X1i3ijEwLo2w1eR4bLmQLL29Coa28ZSJbpN+NlHZA==
+next-intl@^4.16.3:
+  version "4.16.3"
+  resolved "https://registry.yarnpkg.com/next-intl/-/next-intl-4.16.3.tgz#817e6dab95d32fa913242e3641f10f0a17d517b1"
+  integrity sha512-lFOTHVkX3IhrAFjlgT4pHV4LjpX9ZHq6jy4/JuCuLn8Tz0Z53Av037YV3lFxrU4q3ocJusAZs0dcp5CKiX2FLA==
   dependencies:
     "@eloqnt/config" "~0.1.2"
     "@eloqnt/extractor" "~0.1.0"
-    "@eloqnt/format-json" "~0.1.1"
+    "@eloqnt/format-json" "~0.1.2"
     "@eloqnt/format-po" "~0.1.2"
     "@eloqnt/messages" "~0.1.0"
-    "@formatjs/intl-localematcher" "^0.8.1"
+    "@formatjs/intl-localematcher" "^0.10.1"
     "@parcel/watcher" "^2.6.0"
     "@swc/core" "~1.16.0"
     icu-minify "^4.15.3"
