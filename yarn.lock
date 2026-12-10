@@ -3965,10 +3965,10 @@ negotiator@^1.0.0:
   dependencies:
     content-type "^2.1.0"
 
-next-intl@^4.17.1:
-  version "4.17.1"
-  resolved "https://registry.yarnpkg.com/next-intl/-/next-intl-4.17.1.tgz#14192849925cb6cb7f5701235693ac0cc6eefcbd"
-  integrity sha512-ZjKbQJrVVNABrhjBxYg9x9OTucnsOjat0uHDn5lsspTXeMXDs+SuQyN2SpDWF/53jtNhal9SO4My6kuDTSub2Q==
+next-intl@^4.17.2:
+  version "4.17.2"
+  resolved "https://registry.yarnpkg.com/next-intl/-/next-intl-4.17.2.tgz#7a3cfed78b06741dc078308e0c8933f89e5b6b12"
+  integrity sha512-afcNxHpD5AFctvCJiLH4C+rRCHSV40+qkq8r2TX4LDrwdh4SnYQ4BuZc/66gf79igsrZ7LsIyLN38WV98LJCYg==
   dependencies:
     "@eloqnt/config" "~0.1.2"
     "@eloqnt/extractor" "~0.1.2"
@@ -3981,7 +3981,7 @@ next-intl@^4.17.1:
     "@parcel/watcher" "^2.6.0"
     "@swc/core" "~1.16.0"
     negotiator "^1.0.0"
-    use-intl "^4.16.1"
+    use-intl "^4.16.2"
 
 next@^16.5.1:
   version "16.5.1"
@@ -5073,10 +5073,10 @@ uri-js@^4.2.2:
   dependencies:
     punycode "^2.1.0"
 
-use-intl@^4.16.1:
-  version "4.16.1"
-  resolved "https://registry.yarnpkg.com/use-intl/-/use-intl-4.16.1.tgz#0f6f111a61f6c71fa2d8e5de1942b497a0c2a962"
-  integrity sha512-t93soPTSztjXqkyIgGehfj7vTSQ66335VtHxiwEKwqrfF97HB4DSQ9hAcAi4l8Llxfxe6XwRUhupx6JKuIA6nw==
+use-intl@^4.16.2:
+  version "4.16.2"
+  resolved "https://registry.yarnpkg.com/use-intl/-/use-intl-4.16.2.tgz#9c367f30ee842d714c4020047a4b910463e2bcf9"
+  integrity sha512-PJ+qmpBkQvmDTzRVtZucwURQmezIAAkECKlU/2T14iKMFb5biPE91lRh1ArerM1WWubyyu42cFjA5AuUdWYWJQ==
   dependencies:
     "@eloqnt/icu-minify" "^4.16.1"
     "@formatjs/fast-memoize" "^3.1.0"
