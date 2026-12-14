@@ -3951,10 +3951,10 @@ negotiator@^1.0.0:
   dependencies:
     content-type "^2.1.0"
 
-next-intl@^4.17.2:
-  version "4.17.2"
-  resolved "https://registry.yarnpkg.com/next-intl/-/next-intl-4.17.2.tgz#7a3cfed78b06741dc078308e0c8933f89e5b6b12"
-  integrity sha512-afcNxHpD5AFctvCJiLH4C+rRCHSV40+qkq8r2TX4LDrwdh4SnYQ4BuZc/66gf79igsrZ7LsIyLN38WV98LJCYg==
+next-intl@^4.17.3:
+  version "4.17.3"
+  resolved "https://registry.yarnpkg.com/next-intl/-/next-intl-4.17.3.tgz#37502452fcca44bc45939d6d03d76401bda82390"
+  integrity sha512-lSYNe+/xUEj5QIfrwIHbirOMMfuHwGrngmPMQmC0Z5mSyIJgbDo22p0N0yigTa95XVL1BRn8YwnavCdsqhBvEg==
   dependencies:
     "@eloqnt/config" "~0.1.2"
     "@eloqnt/extractor" "~0.1.2"
