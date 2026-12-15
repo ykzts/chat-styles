@@ -665,10 +665,10 @@
     "@eslint-community/eslint-utils" "4.9.1"
     fast-glob "3.3.1"
 
-"@next/mdx@^16.5.1":
-  version "16.5.1"
-  resolved "https://registry.yarnpkg.com/@next/mdx/-/mdx-16.5.1.tgz#ed45ccb408a8379150dd601ee90c3e4d7e4870a3"
-  integrity sha512-80mMw6RNq/gtKuf/ME5mML9h6zyIFn03s/s/0OTNRgGO2WTy5tkwiMvNrLvA6G/jox+dHJIZ2bbYX6Ss9s3ndQ==
+"@next/mdx@^16.5.2":
+  version "16.5.2"
+  resolved "https://registry.yarnpkg.com/@next/mdx/-/mdx-16.5.2.tgz#2c7835af154d8104d979568ee41088b30ddc3b9f"
+  integrity sha512-YDrJpwtf0pDSjD0GQgtUJW/OkhtCnF0wcxYOEgcC69Afmf25IXpJrVTScNgsG8AvgIMaSNf8K5SuwBxNpbWsng==
   dependencies:
     source-map "^0.7.0"
 
