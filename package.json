@@ -1,8 +1,8 @@
 {
   "author": "Yamagishi Kazutoshi <ykzts@desire.sh>",
   "dependencies": {
-    "@mdx-js/loader": "^3.1.1",
-    "@mdx-js/react": "^3.1.1",
+    "@mdx-js/loader": "^3.2.0",
+    "@mdx-js/react": "^3.2.0",
     "@next/mdx": "^16.5.3",
     "@tanstack/react-form": "^1.33.6",
     "@types/mdx": "^2.0.14",
